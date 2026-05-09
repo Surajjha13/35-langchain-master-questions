@@ -96,8 +96,8 @@ python "10 easy/1.py"
 | --- | --- | --- | --- | --- |
 | 01 | Build a simple chain using `ChatPromptTemplate \| llm \| StrOutputParser` with Groq | LCEL, ChatPromptTemplate, Groq | Done | [Open file](10%20easy/1.py) |
 | 02 | Use `MessagesPlaceholder` and maintain multi-turn chat history manually with a list | Chat history, MessagesPlaceholder | Done | [Open file](10%20easy/2.py) |
-| 03 | Build a sequential chain using LCEL — output of first prompt feeds into second | Sequential chains, LCEL | Done | Coming soon |
-| 04 | Use `RunnableParallel` to run two different prompts at the same time and compare outputs | RunnableParallel | Coming soon | Coming soon |
+| 03 | Build a sequential chain using LCEL — output of first prompt feeds into second | Sequential chains, LCEL | Done | [Open file](10%20easy/3.py) |
+| 04 | Use `RunnableParallel` to run two different prompts at the same time and compare outputs | RunnableParallel | Done | [Open file](10%20easy/4.py) |
 | 05 | Load a PDF with `PyPDFLoader` and print all page contents | PDF loading, PyPDFLoader | Coming soon | Coming soon |
 | 06 | Split a document using `RecursiveCharacterTextSplitter` with custom `chunk_size` and `chunk_overlap` | Text splitting | Coming soon | Coming soon |
 | 07 | Generate embeddings using `HuggingFaceEmbeddings` (free, no OpenAI key needed) | Embeddings | Coming soon | Coming soon |
@@ -159,10 +159,10 @@ That is where the real learning happens.
 ## Current Progress
 
 ```text
-Easy   : 03 / 10 completed
+Easy   : 04 / 10 completed
 Medium : 00 / 15 completed
 Hard   : 00 / 10 completed
-Total  : 03 / 35 completed
+Total  : 04 / 35 completed
 ```
 
 ## Requirements
